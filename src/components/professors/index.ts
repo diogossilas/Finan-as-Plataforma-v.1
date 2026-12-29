@@ -1,0 +1,1 @@
+export { ProfessorsView } from './ProfessorsView';
