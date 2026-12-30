@@ -156,14 +156,14 @@ As leituras executam mesclagem com `DEFAULT_PROFILE` no caso do perfil e valida�
 ### 8.2 Tokens Visuais e Temas (`src/index.css`)
 - Tipografia definida via `@theme`: `Libre Caslon Display` (`--font-display`), `Libre Caslon Text` (`--font-sans`) e `JetBrains Mono` (`--font-mono`).
 - O modo escuro é ativado adicionando a classe `dark` em `document.documentElement` (`@custom-variant dark (&:where(.dark, .dark *));`).
-- Cores semânticas são declaradas em variáveis CSS em `:root` e sobrescritas em `html.dark` (`--bg-page`, `--bg-surface`, `--text-ink`, `--accent-rose`, `--accent-green`, `--hero-scrim-*` e `--profile-cover-*`).
+- Cores semânticas são declaradas em variáveis CSS em `:root` e sobrescritas em `html.dark` (`--bg-page`, `--bg-surface`, `--bg-elevated`, `--bg-deep`, `--text-ink`, `--accent-rose`, `--accent-green`, `--hero-scrim-*` e `--profile-cover-*`), adotando no tema escuro preto (`#050709`), cinza chumbo extremamente escuro (`#0C1015` / `#11171E` / `#18202A`) e destaques em azul ciano (`#22D3EE` / `#67E8F9` / `#0E7490`).
 - No componente `ProfileView.tsx`, a imagem de fundo cobre **100%** do cartão de cabeçalho, recebendo degradê adaptativo composto pelos tokens `--profile-cover-from`, `--profile-cover-via` e `--profile-cover-to` para preservar legibilidade em ambos os temas.
 
 ---
 
 ## 9. Estratégia de Ativos e Fallbacks
 
-- Capas de cursos residem em `public/assets/images/` e são referenciadas por caminho absoluto (`/assets/images/<arquivo>`).
+- Capas atuais de cursos residem em `public/assets/images/` (`corp-*.jpg`, fotografias corporativas panorâmicas do século XXI em proporção `4:3`) e são referenciadas por caminho absoluto (`/assets/images/<arquivo>`). As capas impressionistas anteriores permanecem preservadas em `public/assets/images/versao-anterior/`.
 - Logotipo institucional (`BRAND_LOGO_SRC`) e foto de perfil (`USER_PROFILE_PHOTO`) são encapsulados em `src/components/shared/Identity.tsx`. Ambos registram handler `onError`:
   - Em falha do logotipo, é renderizado um monograma SVG vetorial.
   - Em falha da foto do usuário, são exibidas as iniciais geradas por `getInitials(name)` sobre gradiente de marca.

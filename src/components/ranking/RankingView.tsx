@@ -84,11 +84,11 @@ const RankingTable: React.FC<{
                         entry.isCurrentUser
                           ? 'bg-[var(--btn-primary-bg)] text-[var(--btn-primary-text)] ring-2 ring-[var(--accent-gold)]'
                           : isTop1
-                          ? 'bg-[#B85B73] text-white'
+                          ? 'bg-[#0891B2] text-white'
                           : isTop2
-                          ? 'bg-[#2E5A42] text-white'
+                          ? 'bg-[#1E293B] text-[#67E8F9]'
                           : isTop3
-                          ? 'bg-[#7A3549] text-white'
+                          ? 'bg-[#0E7490] text-white'
                           : 'bg-[var(--bg-elevated)] text-[var(--text-body)]'
                       }`}
                     >

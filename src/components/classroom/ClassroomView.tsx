@@ -270,15 +270,15 @@ export const ClassroomView: React.FC<ClassroomViewProps> = ({
         {/* Left Main Stage */}
         <div className="lg:col-span-8">
           {/* Responsive 16:9 YouTube Player / 0–10s Completion Countdown */}
-          <div className="overflow-hidden rounded-[5px] border border-[var(--border-main)] bg-[#0E110F]">
-            <div className="relative aspect-video w-full bg-[#0E110F]">
+          <div className="overflow-hidden rounded-[5px] border border-[var(--border-main)] bg-[#050709]">
+            <div className="relative aspect-video w-full bg-[#050709]">
               {countdownOpen ? (
                 <div
                   role="region"
                   aria-live="polite"
-                  className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#0B0D0C] via-[#121614] to-[#19201C] px-5 py-6 text-center text-[#F5F2F0] sm:px-10"
+                  className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#050709] via-[#0C1015] to-[#11171E] px-5 py-6 text-center text-[#F1F6F9] sm:px-10"
                 >
-                  <div className="inline-flex items-center gap-2 text-xs font-semibold text-[#7EB08E]">
+                  <div className="inline-flex items-center gap-2 text-xs font-semibold text-[#67E8F9]">
                     <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                     <span>
                       {nextLesson
@@ -294,22 +294,22 @@ export const ClassroomView: React.FC<ClassroomViewProps> = ({
                           ? t.classroomView.countdownPaused
                           : t.classroomView.countdownNextIn(remainingSec)}
                       </h2>
-                      <p className="mt-2 max-w-xl text-sm font-medium text-[#E3A0AF]">
+                      <p className="mt-2 max-w-xl text-sm font-medium text-[#22D3EE]">
                         {nextLesson.code} {nextLesson.title}
                       </p>
-                      <p className="mt-1 font-mono text-xs text-[#C9CFCB]">
+                      <p className="mt-1 font-mono text-xs text-[#B6C2CE]">
                         {nextLesson.speakerDisplay} · {nextLesson.durationLabel}
                       </p>
 
                       {/* 0 to 10s Progress Bar */}
                       <div className="mt-5 w-full max-w-md">
-                        <div className="flex items-center justify-between font-mono text-[11px] tabular-nums text-[#C9CFCB]">
+                        <div className="flex items-center justify-between font-mono text-[11px] tabular-nums text-[#B6C2CE]">
                           <span>0s</span>
                           <span>{t.classroomView.countdownElapsed(elapsedSec)}</span>
                         </div>
                         <div className="mt-1.5 h-2 w-full overflow-hidden rounded-[5px] bg-white/15">
                           <div
-                            className="h-full bg-[#E3A0AF] transition-all duration-100 ease-linear"
+                            className="h-full bg-[#22D3EE] transition-all duration-100 ease-linear"
                             style={{ width: `${countdownPct}%` }}
                           />
                         </div>
@@ -344,7 +344,7 @@ export const ClassroomView: React.FC<ClassroomViewProps> = ({
                         <button
                           type="button"
                           onClick={handleGoNextNow}
-                          className="inline-flex cursor-pointer items-center gap-2 rounded-[5px] bg-[#2E5A42] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#3B7053] sm:text-sm"
+                          className="inline-flex cursor-pointer items-center gap-2 rounded-[5px] bg-[#0E7490] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#0891B2] sm:text-sm"
                         >
                           <span>{t.classroomView.countdownGoNext}</span>
                           <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -356,7 +356,7 @@ export const ClassroomView: React.FC<ClassroomViewProps> = ({
                       <h2 className="mt-3 font-serif-display text-2xl font-bold text-white sm:text-3xl">
                         {t.classroomView.countdownCourseCompleted}
                       </h2>
-                      <p className="mt-2 max-w-md text-sm text-[#C9CFCB]">
+                      <p className="mt-2 max-w-md text-sm text-[#B6C2CE]">
                         {t.classroomView.countdownCourseDoneBody}
                       </p>
                       <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -371,7 +371,7 @@ export const ClassroomView: React.FC<ClassroomViewProps> = ({
                         <button
                           type="button"
                           onClick={onBackHome}
-                          className="inline-flex cursor-pointer items-center gap-2 rounded-[5px] bg-[#2E5A42] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#3B7053] sm:text-sm"
+                          className="inline-flex cursor-pointer items-center gap-2 rounded-[5px] bg-[#0E7490] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#0891B2] sm:text-sm"
                         >
                           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                           <span>{t.classroomView.countdownBackCourses}</span>
@@ -670,7 +670,7 @@ export const ClassroomView: React.FC<ClassroomViewProps> = ({
                   onClick={() => setThemeFilter('all')}
                   className={`cursor-pointer rounded-[5px] border px-2 py-1 text-[11px] font-semibold transition-colors ${
                     themeFilter === 'all'
-                      ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#0E110F]'
+                      ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#050709]'
                       : 'border-[var(--border-soft)] bg-[var(--bg-page)] text-[var(--text-body)] hover:border-[var(--accent-gold)]'
                   }`}
                 >
@@ -683,7 +683,7 @@ export const ClassroomView: React.FC<ClassroomViewProps> = ({
                     onClick={() => setThemeFilter(theme)}
                     className={`cursor-pointer rounded-[5px] border px-2 py-1 text-[11px] font-semibold transition-colors ${
                       themeFilter === theme
-                        ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#0E110F]'
+                        ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#050709]'
                         : 'border-[var(--border-soft)] bg-[var(--bg-page)] text-[var(--text-body)] hover:border-[var(--accent-gold)]'
                     }`}
                   >

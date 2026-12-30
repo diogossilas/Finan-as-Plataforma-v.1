@@ -120,7 +120,7 @@ export const ProfessorsView: React.FC<ProfessorsViewProps> = ({
             onClick={() => setThemeFilter('all')}
             className={`cursor-pointer rounded-[5px] border px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors ${
               themeFilter === 'all'
-                ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#0E110F]'
+                ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#050709]'
                 : 'border-[var(--border-main)] bg-[var(--bg-surface)] text-[var(--text-body)] hover:border-[var(--accent-gold)] hover:text-[var(--text-heading)]'
             }`}
           >
@@ -135,7 +135,7 @@ export const ProfessorsView: React.FC<ProfessorsViewProps> = ({
               onClick={() => setThemeFilter(theme)}
               className={`cursor-pointer rounded-[5px] border px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors ${
                 themeFilter === theme
-                  ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#0E110F]'
+                  ? 'border-[var(--accent-gold)] bg-[var(--accent-gold)] text-[#050709]'
                   : 'border-[var(--border-main)] bg-[var(--bg-surface)] text-[var(--text-body)] hover:border-[var(--accent-gold)] hover:text-[var(--text-heading)]'
               }`}
             >

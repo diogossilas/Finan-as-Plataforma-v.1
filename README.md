@@ -33,7 +33,8 @@ Para a descrição técnica detalhada do funcionamento interno, fluxo de dados, 
 ├── package.json                       # Dependências e scripts NPM
 ├── vite.config.ts                     # Configuração do Vite e Tailwind CSS v4
 ├── tsconfig.json                      # Configuração do compilador TypeScript
-├── public/assets/images/              # Capas dos cursos servidas em /assets/images/*
+├── public/assets/images/              # Capas corporativas atuais (corp-*.jpg) servidas em /assets/images/*
+│   └── versao-anterior/               # Cópia preservada das capas impressionistas anteriores
 └── src/
     ├── main.tsx                       # Inicialização da árvore React
     ├── App.tsx                        # Estado global e controle das 5 visualizações
@@ -99,7 +100,8 @@ Para a descrição técnica detalhada do funcionamento interno, fluxo de dados, 
 2. Referenciar o `id` em `speakerIds` ou `guestIds` nas aulas correspondentes. O perfil e suas playlists temáticas passam a ser exibidos automaticamente em `ProfessorsView`.
 
 ### Substituição de imagens e identidade visual
-- Capas de cursos: armazenar em `public/assets/images/` e referenciar como `/assets/images/<arquivo>` em `src/data/cursos/courses.ts`.
+- Capas de cursos: fotografias corporativas panorâmicas do século XXI armazenadas em `public/assets/images/` (`corp-*.jpg`) e referenciadas como `/assets/images/<arquivo>` em `src/data/cursos/courses.ts`. As capas da versão anterior permanecem preservadas sem exclusão em `public/assets/images/versao-anterior/`.
+- Paleta visual padrão (tema escuro): preto profundo (`#050709`), cinza chumbo extremamente escuro (`#0C1015`, `#11171E`, `#18202A`) e destaques em azul ciano (`#22D3EE`, `#67E8F9`, `#0E7490`).
 - Logotipo e foto do perfil: ajustar `BRAND_LOGO_SRC` e `USER_PROFILE_PHOTO` em `src/components/shared/Identity.tsx`.
 - Cabeçalho de perfil (`src/components/profile/ProfileView.tsx`): imagem de fundo aplicada em 100% da área do cartão superior, com degradê adaptativo controlado pelas variáveis `--profile-cover-*` em `src/index.css`.
 

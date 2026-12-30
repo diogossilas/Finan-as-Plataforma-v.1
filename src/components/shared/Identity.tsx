@@ -23,15 +23,15 @@ export const BrandLogo: React.FC<{ className?: string }> = ({ className = 'h-10 
           rx="27"
           ry="13"
           transform="rotate(-24 32 32)"
-          stroke="#E3A0AF"
+          stroke="#22D3EE"
           strokeWidth="2.2"
         />
-        <circle cx="51" cy="21" r="2.2" fill="#E3A0AF" />
-        <circle cx="13" cy="43" r="1.8" fill="#6FA07F" />
+        <circle cx="51" cy="21" r="2.2" fill="#22D3EE" />
+        <circle cx="13" cy="43" r="1.8" fill="#38BDF8" />
         <text
           x="14"
           y="42"
-          fill="#2E5A42"
+          fill="#67E8F9"
           fontFamily="Georgia, serif"
           fontWeight="700"
           fontSize="28"
@@ -41,7 +41,7 @@ export const BrandLogo: React.FC<{ className?: string }> = ({ className = 'h-10 
         <text
           x="31"
           y="43"
-          fill="#C87489"
+          fill="#0891B2"
           fontFamily="Georgia, serif"
           fontWeight="700"
           fontSize="28"
@@ -70,7 +70,7 @@ export const UserAvatarImage: React.FC<{ name: string; className?: string }> = (
 
   if (failed) {
     return (
-      <span className="flex h-full w-full items-center justify-center rounded-full bg-gradient-to-br from-[#1F3F2E] via-[#2E5A42] to-[#8F3B52] font-serif-display font-bold text-[#F7F5F4] select-none">
+      <span className="flex h-full w-full items-center justify-center rounded-full bg-gradient-to-br from-[#050709] via-[#11171E] to-[#0E7490] font-serif-display font-bold text-[#F1F6F9] select-none">
         {getInitials(name)}
       </span>
     );

@@ -82,7 +82,7 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
               src={activeCourse.coverImage}
               alt={activeCourse.title}
               referrerPolicy="no-referrer"
-              className="pointer-events-none absolute inset-0 h-full w-full scale-[1.08] object-cover object-center"
+              className="pointer-events-none absolute inset-0 h-full w-full scale-[1.02] object-cover object-center"
             />
             <div
               aria-hidden="true"

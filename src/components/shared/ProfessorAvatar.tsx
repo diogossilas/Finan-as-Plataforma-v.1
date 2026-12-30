@@ -14,9 +14,9 @@ const SIZE_CLASSES: Record<NonNullable<ProfessorAvatarProps['size']>, string> = 
 };
 
 const TONE_CLASSES: Record<NonNullable<Professor['avatarTone']>, string> = {
-  navy: 'from-[#1F3F2E] via-[#2E5A42] to-[#12241A] text-[#F7F5F4] ring-[#E3A0AF]/75',
-  burgundy: 'from-[#8F3B52] via-[#A84A63] to-[#5E2334] text-[#F7F5F4] ring-[#F2CED6]/75',
-  gold: 'from-[#2A332E] via-[#3D4C44] to-[#151A17] text-[#F7F5F4] ring-[#E3A0AF]/70',
+  navy: 'from-[#0C1015] via-[#0E7490] to-[#050709] text-[#F1F6F9] ring-[#22D3EE]/75',
+  burgundy: 'from-[#11171E] via-[#0891B2] to-[#083344] text-[#F1F6F9] ring-[#67E8F9]/75',
+  gold: 'from-[#18202A] via-[#212B36] to-[#0C1015] text-[#F1F6F9] ring-[#22D3EE]/70',
 };
 
 export const ProfessorAvatar: React.FC<ProfessorAvatarProps> = ({

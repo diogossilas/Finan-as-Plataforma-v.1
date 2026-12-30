@@ -27,15 +27,15 @@ export const CourseCard: React.FC<CourseCardProps> = ({
       onClick={() => onSelect(course.id)}
       className="group flex h-full w-full cursor-pointer flex-col overflow-hidden rounded-[5px] border border-[var(--border-main)] bg-[var(--bg-surface)] text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--accent-gold)] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-gold)]"
     >
-      {/* Vertical Artwork Container */}
-      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[var(--bg-elevated)]">
+      {/* Panoramic Artwork Container */}
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[var(--bg-elevated)]">
         {!imgError ? (
           <img
             src={course.coverImage}
             alt={course.title}
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
-            className="h-full w-full scale-[1.09] object-cover transition-transform duration-500 group-hover:scale-[1.12]"
+            className="h-full w-full scale-[1.02] object-cover transition-transform duration-500 group-hover:scale-[1.06]"
           />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center bg-[var(--bg-elevated)] p-5 text-center">

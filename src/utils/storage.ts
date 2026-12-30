@@ -13,7 +13,7 @@ export const DEFAULT_PROFILE: UserProfile = {
   handle: '@diogossilas',
   location: 'Brasil',
   bio: 'Acervo de estudos dedicado a finanças pessoais, macroeconomia, comportamento e mercado de capitais.',
-  avatarColor: '#2E5A42',
+  avatarColor: '#0E7490',
 };
 
 export function loadCompletedLessons(): string[] {

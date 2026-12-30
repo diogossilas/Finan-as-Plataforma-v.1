@@ -61,7 +61,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
       handle: handle.trim() || '@estudante',
       location: location.trim() || 'Brasil',
       bio: bio.trim(),
-      avatarColor: profile.avatarColor || '#2E5A42',
+      avatarColor: profile.avatarColor || '#0E7490',
     });
     setSavedNotice(true);
     setTimeout(() => setSavedNotice(false), 3000);
@@ -77,7 +77,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
           alt=""
           aria-hidden="true"
           referrerPolicy="no-referrer"
-          className="pointer-events-none absolute inset-0 h-full w-full scale-[1.04] object-cover object-center"
+          className="pointer-events-none absolute inset-0 h-full w-full scale-[1.02] object-cover object-center"
         />
         <div
           aria-hidden="true"
@@ -224,13 +224,13 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
                     type="button"
                     onClick={() => onOpenCourse(course.id)}
                     aria-label={course.title}
-                    className="h-24 w-16 shrink-0 cursor-pointer overflow-hidden rounded-[5px] border border-[var(--border-main)] bg-[var(--bg-elevated)] sm:h-28 sm:w-[74px]"
+                    className="h-20 w-28 shrink-0 cursor-pointer overflow-hidden rounded-[5px] border border-[var(--border-main)] bg-[var(--bg-elevated)] sm:h-[84px] sm:w-[112px]"
                   >
                     <img
                       src={course.coverImage}
                       alt={course.title}
                       referrerPolicy="no-referrer"
-                      className="h-full w-full scale-[1.09] object-cover transition-transform duration-300 hover:scale-[1.12]"
+                      className="h-full w-full scale-[1.02] object-cover transition-transform duration-300 hover:scale-[1.06]"
                     />
                   </button>
 
